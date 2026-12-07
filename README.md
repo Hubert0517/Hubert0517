@@ -4,7 +4,7 @@ Computer Science at PolyU, Hong Kong.
 
 I'm interested in building software around the things I enjoy — games, AI and music. Lately, most of my coding time has gone into figuring out how LLMs can fit into a real multiplayer game.
 
-## What I'm building
+## Projects
 
 ### Online LLM D&D
 
@@ -15,6 +15,16 @@ Players create characters, explore maps and play together in real time. I'm work
 `React` · `TypeScript` · `Python` · `PostgreSQL` · `WebSocket`
 
 *Final-year project — currently in development. Source code is private for now.*
+
+### [StudyCoach](https://github.com/Hubert0517/Study-Coach-Public)
+
+A local study tool that lets you upload lecture notes and other documents, search their contents and practise matching excerpts to their sources.
+
+This was a team project. My main contribution was document parsing, metadata-aware chunking and hybrid retrieval.
+
+`Python` · `Streamlit` · `Document retrieval`
+
+[Source code & setup guide](https://github.com/Hubert0517/Study-Coach-Public)
 
 ## Tools I work with
 
