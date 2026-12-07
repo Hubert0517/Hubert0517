@@ -1,77 +1,58 @@
-
 <div align="center">
 
-# Hi, I'm Hubert.
+<img src="./assets/banner.svg" alt="Hubert — AI agents, full-stack development and game development" width="960" />
 
-### Building intelligent systems and interactive worlds.
+Computer Science · Software Development · Interactive Systems
 
-Software Developer · AI Enthusiast · Game Developer
-
-[![GitHub](https://img.shields.io/badge/GitHub-Hubert0517-181717?style=for-the-badge&logo=github)](https://github.com/Hubert0517)
+[![GitHub](https://img.shields.io/badge/GitHub-Hubert0517-2448C7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Hubert0517)
 
 </div>
 
----
+## About me
 
-## About Me
+I have a Computer Science background at The Hong Kong Polytechnic University and enjoy building software at the intersection of AI, games and interactive experiences. I'm particularly interested in LLM agents, real-time multiplayer systems and full-stack development.
 
-- Computer Science background at The Hong Kong Polytechnic University
-- Passionate about AI, LLM Agents, and Game Development
-- Currently developing an AI-powered Virtual Tabletop for D&D
-- Exploring AI-assisted software engineering and agentic workflows
-- Interested in building meaningful, interactive experiences
+<div align="center">
+  <img src="./assets/developer-card.svg" alt="RPG-inspired developer card: World Builder, focusing on AI agents, full-stack and game development" width="760" />
+</div>
 
-## Featured Project
+## Featured project
 
-### Online LLM D&D — AI-Powered Virtual Tabletop
+### Online LLM D&D — AI-powered virtual tabletop
 
-An interactive tabletop RPG platform exploring the integration
-of large language models with multiplayer gameplay.
+**Final-year project · In development**
 
-**Core areas:**
+A multiplayer tabletop RPG platform exploring how large language models can support interactive storytelling and gameplay.
 
-- AI Dungeon Master and LLM orchestration
-- Multiplayer Virtual Tabletop
-- Interactive storytelling and world exploration
-- Character creation and inventory management
-- Campaign management
-- Real-time communication
+| Area | Focus |
+| --- | --- |
+| AI & orchestration | AI Dungeon Master and LLM integration |
+| Gameplay | Character creation, inventory and campaign management |
+| Multiplayer | Real-time player communication and state synchronization |
+| Engineering | Frontend, backend, persistent data and deployment |
 
-[View Repository](https://github.com/Hubert0517/PWM1_2026_Hubert)
+The source repository is currently private.
 
-## Tech Stack
+## Tech stack
 
-### Languages & Frameworks
+**Languages & frameworks**
 
-[![Skills](https://skillicons.dev/icons?i=python,js,ts,react,nodejs,html,css)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=python,js,ts,react,nodejs,html,css&perline=7)](https://skillicons.dev)
 
-### Infrastructure & Developer Tools
+**Infrastructure & developer tools**
 
-[![Skills](https://skillicons.dev/icons?i=postgres,git,github,cloudflare,linux,vscode)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=postgres,git,github,cloudflare,linux,vscode&perline=6)](https://skillicons.dev)
 
-### Areas of Interest
+## Currently exploring
 
-- Large Language Models & AI Agents
-- Game Development
-- Full-Stack Software Engineering
-- Real-Time Multiplayer Systems
-- Cloud Infrastructure
-- Open Source Development
+- Agentic AI and AI-assisted software engineering
+- Procedural storytelling and game systems
+- Scalable multiplayer architectures
+- Open-source development and developer tooling
 
-## Currently Exploring
+## Beyond coding
 
-- Agentic AI architectures
-- Procedural storytelling
-- AI-assisted software development
-- Scalable multiplayer game systems
-
-## Beyond Coding
-
-- Gaming & Esports
-- Guitar & Japanese Rock
-- Dungeons & Dragons
-- Chess & Board Games
-- Basketball & Football
+Gaming & esports · Guitar & Japanese rock · Dungeons & Dragons · Chess & board games · Basketball & football
 
 ---
 
