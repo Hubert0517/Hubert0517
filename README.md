@@ -1,35 +1,43 @@
-# Hey, I'm Hubert.
+# Hubert Sze
 
-Computer Science at PolyU, Hong Kong.
+Computer Science · PolyU, Hong Kong
 
-I'm interested in building software around the things I enjoy — games, AI and music. Lately, most of my coding time has gone into figuring out how LLMs can fit into a real multiplayer game.
+I like making games, experimenting with AI, and building small tools that solve everyday problems.
 
-## Projects
+<br>
 
-### Online LLM D&D
+## Selected work
 
-A virtual tabletop for playing D&D online with an AI Dungeon Master.
+### 01 / Online LLM D&D
 
-Players create characters, explore maps and play together in real time. I'm working on the parts that connect the game rules, the shared game state and the AI DM, as well as the frontend and deployment.
+A multiplayer virtual tabletop with an AI Dungeon Master. I'm exploring how language models can work with game rules, shared world state and real-time player interactions.
 
-`React` · `TypeScript` · `Python` · `PostgreSQL` · `WebSocket`
+*React / TypeScript / Python / PostgreSQL / WebSocket*
 
-*Final-year project — currently in development. Source code is private for now.*
+Final-year project · In development
 
-### [StudyCoach](https://github.com/Hubert0517/Study-Coach-Public)
+<br>
 
-A local study tool that lets you upload lecture notes and other documents, search their contents and practise matching excerpts to their sources.
+### 02 / [StudyCoach](https://github.com/Hubert0517/Study-Coach-Public)
 
-This was a team project. My main contribution was document parsing, metadata-aware chunking and hybrid retrieval.
+A local study workspace for searching uploaded documents and practising with source excerpts.
 
-`Python` · `Streamlit` · `Document retrieval`
+My contribution to this team project: document parsing, metadata-aware chunking and hybrid retrieval.
 
-[Source code & setup guide](https://github.com/Hubert0517/Study-Coach-Public)
+*Python / Streamlit*
 
-## Tools I work with
+[Source code and setup guide →](https://github.com/Hubert0517/Study-Coach-Public)
 
-Python, TypeScript, JavaScript, React, Node.js, PostgreSQL, Linux, Git and Cloudflare.
+<br>
 
-## Away from the keyboard
+## Toolkit
 
-I play guitar, listen to Japanese rock, and enjoy D&D, chess and board games. I'm also into esports, basketball and football.
+**Languages** — Python, TypeScript, JavaScript  
+**Development** — React, Node.js, PostgreSQL  
+**Infrastructure** — Linux, Git, Cloudflare
+
+<br>
+
+---
+
+Outside of coding, you'll find me playing guitar, listening to Japanese rock, rolling dice or watching football.
