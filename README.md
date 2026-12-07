@@ -28,9 +28,7 @@ This was a team project. My main contribution was document parsing, metadata-awa
 
 ## Tools I work with
 
-[![Python, TypeScript, JavaScript, React, Node.js](https://skillicons.dev/icons?i=python,ts,js,react,nodejs&perline=5)](https://skillicons.dev)
-
-[![PostgreSQL, Linux, Git, GitHub, Cloudflare](https://skillicons.dev/icons?i=postgres,linux,git,github,cloudflare&perline=5)](https://skillicons.dev)
+Python, TypeScript, JavaScript, React, Node.js, PostgreSQL, Linux, Git and Cloudflare.
 
 ## Away from the keyboard
 
