@@ -1,71 +1,37 @@
-<div align="center">
+# Hey, I'm Hubert.
 
-<img src="./assets/banner.svg" alt="Hubert — AI agents, full-stack development and game development" width="960" />
+Computer Science at PolyU, Hong Kong.
 
-Computer Science · Software Development · Interactive Systems
+I'm interested in building software around the things I enjoy — games, AI and music. Lately, most of my coding time has gone into figuring out how LLMs can fit into a real multiplayer game.
 
-[![GitHub](https://img.shields.io/badge/GitHub-Hubert0517-2448C7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Hubert0517)
+## Projects
 
-</div>
+### Online LLM D&D
 
-## About me
+A virtual tabletop for playing D&D online with an AI Dungeon Master.
 
-I have a Computer Science background at The Hong Kong Polytechnic University and enjoy building software at the intersection of AI, games and interactive experiences. I'm particularly interested in LLM agents, real-time multiplayer systems and full-stack development.
+Players create characters, explore maps and play together in real time. I'm working on the parts that connect the game rules, the shared game state and the AI DM, as well as the frontend and deployment.
 
-<div align="center">
-  <img src="./assets/developer-card.svg" alt="RPG-inspired developer card: World Builder, focusing on AI agents, full-stack and game development" width="760" />
-</div>
+`React` · `TypeScript` · `Python` · `PostgreSQL` · `WebSocket`
 
-## Featured project
+*Final-year project — currently in development. Source code is private for now.*
 
-### Online LLM D&D — AI-powered virtual tabletop
+### [StudyCoach](https://github.com/Hubert0517/Study-Coach-Public)
 
-**Final-year project · In development**
+A local study tool that lets you upload lecture notes and other documents, search their contents and practise matching excerpts to their sources.
 
-A multiplayer tabletop RPG platform exploring how large language models can support interactive storytelling and gameplay.
+This was a team project. My main contribution was document parsing, metadata-aware chunking and hybrid retrieval.
 
-| Area | Focus |
-| --- | --- |
-| AI & orchestration | AI Dungeon Master and LLM integration |
-| Gameplay | Character creation, inventory and campaign management |
-| Multiplayer | Real-time player communication and state synchronization |
-| Engineering | Frontend, backend, persistent data and deployment |
+`Python` · `Streamlit` · `Document retrieval`
 
-The source repository is currently private.
+[Source code & setup guide](https://github.com/Hubert0517/Study-Coach-Public)
 
-## Tech stack
+## Tools I work with
 
-**Languages & frameworks**
+[![Python, TypeScript, JavaScript, React, Node.js](https://skillicons.dev/icons?i=python,ts,js,react,nodejs&perline=5)](https://skillicons.dev)
 
-[![Skills](https://skillicons.dev/icons?i=python,js,ts,react,nodejs,html,css&perline=7)](https://skillicons.dev)
+[![PostgreSQL, Linux, Git, GitHub, Cloudflare](https://skillicons.dev/icons?i=postgres,linux,git,github,cloudflare&perline=5)](https://skillicons.dev)
 
-**Infrastructure & developer tools**
+## Away from the keyboard
 
-[![Skills](https://skillicons.dev/icons?i=postgres,git,github,cloudflare,linux,vscode&perline=6)](https://skillicons.dev)
-
-## Currently exploring
-
-- Agentic AI and AI-assisted software engineering
-- Procedural storytelling and game systems
-- Scalable multiplayer architectures
-- Open-source development and developer tooling
-
-## GitHub activity
-
-<div align="center">
-  <img src="./assets/github-stats.svg" alt="Public repository and star counts, refreshed daily after the workflow runs" width="760" />
-</div>
-
-The card uses public repository data only. It does not include private activity. The generator and its tests live in this repository.
-
-## Beyond coding
-
-Gaming & esports · Guitar & Japanese rock · Dungeons & Dragons · Chess & board games · Basketball & football
-
----
-
-<div align="center">
-
-*Always curious. Always building.*
-
-</div>
+I play guitar, listen to Japanese rock, and enjoy D&D, chess and board games. I'm also into esports, basketball and football.
