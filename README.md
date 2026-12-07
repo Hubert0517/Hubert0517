@@ -50,6 +50,14 @@ The source repository is currently private.
 - Scalable multiplayer architectures
 - Open-source development and developer tooling
 
+## GitHub activity
+
+<div align="center">
+  <img src="./assets/github-stats.svg" alt="Public repository and star counts, refreshed daily after the workflow runs" width="760" />
+</div>
+
+The card uses public repository data only. It does not include private activity. The generator and its tests live in this repository.
+
 ## Beyond coding
 
 Gaming & esports · Guitar & Japanese rock · Dungeons & Dragons · Chess & board games · Basketball & football
