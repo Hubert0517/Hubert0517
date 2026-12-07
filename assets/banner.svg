@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240" role="img" aria-labelledby="title desc">
+<title id="title">Hubert — developer portfolio</title><desc id="desc">AI agents, full-stack development and game development.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#081C52"/><stop offset=".6" stop-color="#2448C7"/><stop offset="1" stop-color="#7130CF"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#C4ECFF" opacity=".10"/></pattern></defs>
+<rect width="960" height="240" rx="20" fill="url(#bg)"/><rect width="960" height="240" rx="20" fill="url(#grid)"/>
+<g stroke="#67E8F9" stroke-width="2" fill="none" opacity=".8"><path d="M0 55H82L121 94H168M0 196H99L140 155H169M960 48H881L834 95H792M960 196H875L832 153H792"/><circle cx="168" cy="94" r="4"/><circle cx="169" cy="155" r="4"/><circle cx="792" cy="95" r="4"/><circle cx="792" cy="153" r="4"/></g>
+<g font-family="system-ui,Segoe UI,Arial,sans-serif" text-anchor="middle"><text x="480" y="42" fill="#94F1FF" font-size="14" letter-spacing="5">DEVELOPER PORTFOLIO</text><text x="480" y="113" fill="#FFFFFF" font-size="68" font-weight="750" letter-spacing="8">HUBERT</text><text x="480" y="151" fill="#E5EDFF" font-size="18" font-weight="600">AI AGENTS / FULL-STACK / GAME DEV</text><text x="480" y="201" fill="#B5F5FF" font-size="17">Building intelligent systems and interactive worlds.</text></g>
+</svg>
